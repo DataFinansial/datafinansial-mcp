@@ -4,11 +4,23 @@
   "title": "DataFinansial — IDX Financial Statements",
   "description": "Indonesia Stock Exchange (IDX/BEI) financial statements with PDF source-page provenance.",
   "websiteUrl": "https://datafinansial.com/developers/mcp",
+  "icons": [
+    {
+      "src": "https://datafinansial.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://datafinansial.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/DataFinansial/datafinansial-mcp",
     "source": "github"
   },
-  "version": "2.1.0",
+  "version": "2.1.1",
   "remotes": [
     {
       "type": "streamable-http",
