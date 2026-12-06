@@ -1,8 +1,8 @@
-# DataFinansial MCP — Indonesian Public Company Financial Statements
+# DataFinansial MCP: Indonesian Public Company Financial Statements
 
 Hosted, read-only **Model Context Protocol (MCP)** server for **Indonesian public company financial statements** with source-page PDF provenance.
 
-Connect **Claude**, **ChatGPT**, **Claude Code**, **Cursor**, or any MCP-compatible client directly to structured financial statement figures across Indonesian listed companies — preserving original currency (IDR / USD), printed scale, accounting basis (consolidated vs. single-entity), and annual / YTD / single-quarter period semantics.
+Connect **Claude**, **ChatGPT**, **Claude Code**, **Cursor**, or any MCP-compatible client directly to structured financial statement figures across Indonesian listed companies, preserving original currency (IDR / USD), printed scale, accounting basis (consolidated vs. single-entity), and annual / YTD / single-quarter period semantics.
 
 - **Website:** https://datafinansial.com
 - **MCP Endpoint:** `https://mcp.datafinansial.com/mcp` (`streamable-http`, server `v2.1.0`)
