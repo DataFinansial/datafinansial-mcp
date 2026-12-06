@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.DataFinansial/datafinansial-mcp",
-  "title": "DataFinansial — IDX Financial Statements",
-  "description": "Indonesia Stock Exchange (IDX/BEI) financial statements with PDF source-page provenance.",
+  "title": "DataFinansial — Indonesian Public Company Financials",
+  "description": "Financial statements for Indonesian public companies with PDF source-page provenance.",
   "websiteUrl": "https://datafinansial.com/developers/mcp",
   "icons": [
     {
@@ -20,7 +20,7 @@
     "url": "https://github.com/DataFinansial/datafinansial-mcp",
     "source": "github"
   },
-  "version": "2.1.1",
+  "version": "2.1.2",
   "remotes": [
     {
       "type": "streamable-http",
