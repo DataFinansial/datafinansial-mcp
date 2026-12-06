@@ -1,0 +1,12 @@
+interface:
+  display_name: "Compare IDX companies"
+  short_description: "Compare issuer fundamentals in one shared period"
+  default_prompt: "Use $compare-idx-companies to compare BBCA and BMRI net income and ROE for FY2024."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "datafinansial"
+      description: "Read IDX financial statements, research metrics and source evidence through your connected account."
+      transport: "streamable_http"
+      url: "https://mcp.datafinansial.com/mcp"
