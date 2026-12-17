@@ -10,7 +10,7 @@ Connect **Claude**, **ChatGPT**, **Claude Code**, **Cursor**, or any MCP-compati
 - **Server Card:** https://mcp.datafinansial.com/.well-known/mcp/server-card.json
 - **OAuth Metadata:** https://mcp.datafinansial.com/.well-known/oauth-protected-resource/mcp
 - **Official MCP Registry:** `io.github.DataFinansial/datafinansial-mcp`
-- **Pricing:** Free with a DataFinansial account under fair-use rate limits. No paid subscription tier.
+- **Pricing:** Requires an active Basic pass: Rp39.999 for 30 days or Rp380.000 for 365 days, no automatic renewal ([pricing](https://datafinansial.com/pricing)). Requests are rate-limited per account.
 
 ---
 
@@ -79,14 +79,15 @@ Create a Personal Access Token from [datafinansial.com/account](https://datafina
 
 - **Served:** Financial statement metrics for Indonesian public companies (21 core reported concepts + printed statement line items), calculated ratios/margins/growth with formulas and input fact IDs, and direct source PDF page provenance.
 - **Not served:** Stock prices, market capitalization, price-based valuation ratios (P/E, P/B, EV/EBITDA, dividend yield), EPS, trading/broker data, or public REST API endpoints.
-- **Web alternative for spreadsheets:** Multi-company comparison and exact-decimal CSV export for Excel is available free at [datafinansial.com/model-perusahaan](https://datafinansial.com/model-perusahaan).
+- **Web alternative for spreadsheets:** Multi-company comparison and exact-decimal CSV export for Excel at [datafinansial.com/model-perusahaan](https://datafinansial.com/model-perusahaan): the two latest fiscal years without an account, all years with a free account.
 
 ---
 
 ## Panduan Singkat (Bahasa Indonesia)
 
-**DataFinansial MCP** adalah server MCP gratis untuk mengakses laporan keuangan perusahaan publik Indonesia langsung dari Claude, ChatGPT, atau Cursor, lengkap dengan tautan halaman PDF sumber, mata uang asli (IDR/USD), skala tercetak, serta pemisahan periode tahun buku (FY), kumulatif (YTD), dan satu kuartal.
+**DataFinansial MCP** adalah server MCP untuk mengakses laporan keuangan perusahaan publik Indonesia langsung dari Claude, ChatGPT, atau Cursor, lengkap dengan tautan halaman PDF sumber, mata uang asli (IDR/USD), skala tercetak, serta pemisahan periode tahun buku (FY), kumulatif (YTD), dan satu kuartal.
 
 - Alamat server: `https://mcp.datafinansial.com/mcp`
+- Akses: paket Basic aktif, Rp39.999 untuk 30 hari atau Rp380.000 untuk 365 hari, tanpa perpanjangan otomatis ([harga](https://datafinansial.com/pricing))
 - Autentikasi: OAuth 2.1 (untuk konektor remote Claude.ai dan ChatGPT) atau Personal Access Token dari [datafinansial.com/account](https://datafinansial.com/account)
 - Panduan lengkap: [datafinansial.com/developers/mcp](https://datafinansial.com/developers/mcp)
