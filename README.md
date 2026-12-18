@@ -1,5 +1,7 @@
 # DataFinansial MCP: Indonesian Public Company Financial Statements
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-datafinansial-datafinansial-mcp-204229d6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-datafinansial-datafinansial-mcp-204229d6)
+
 Hosted, read-only **Model Context Protocol (MCP)** server for **Indonesian public company financial statements** with source-page PDF provenance.
 
 Connect **Claude**, **ChatGPT**, **Claude Code**, **Cursor**, or any MCP-compatible client directly to structured financial statement figures across Indonesian listed companies, preserving original currency (IDR / USD), printed scale, accounting basis (consolidated vs. single-entity), and annual / YTD / single-quarter period semantics.
